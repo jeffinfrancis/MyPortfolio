@@ -7,6 +7,7 @@ import dotenv from "dotenv";
 
 import mongoose from "mongoose";
 import app from "./express.js";
+console.log("### CAMPUS API SERVER.JS LOADED ###");
 import router from "./assets-router.js";
 //const assetsRouter = require("./server/assets-router");
 //import contactRoutes from "./routes/contact.routes.js";
@@ -33,8 +34,13 @@ app.use("/api/projects", projectRoutes);
 app.use("/api/qualifications", qualificationRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/users", userRoutes);
-app.use("/", function (req, res) {
-  res.send({ message: "Welcome to My Portfolio Application" });
+app.use("/", (req, res) => {
+  console.log("### WELCOME ROUTE HIT ###", req.method, req.originalUrl);
+
+  res.status(404).json({
+    message: "Welcome route should not handle API requests",
+    path: req.originalUrl
+  });
 });
 
 mongoose
