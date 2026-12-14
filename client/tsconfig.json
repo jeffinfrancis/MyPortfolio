@@ -20,8 +20,10 @@
 
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+
+    "types": ["cypress", "node"]
   },
-  "include": ["src"],
+  "include": ["src","cypress"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
