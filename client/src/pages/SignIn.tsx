@@ -56,6 +56,10 @@ export default function SignIn() {
           <span className="text-sm text-muted">
             New here? <Link to="/signup" className="text-accent underline">Create an account</Link>
           </span>
+          <p className="mt-6 text-center text-sm text-gray-500">
+  Welcome to my Portfolio Application.
+  Explore my projects, technical skills, and experience.
+</p>
         </div>
       </form>
     </section>
